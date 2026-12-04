@@ -6,6 +6,7 @@ on:
 
 jobs:
   analyse:
+    if: false # \todo Reinstate when CodeQL supports Kotlin 2.5. See https://github.com/github/codeql/issues/23167
     strategy:
       matrix:
         os:
